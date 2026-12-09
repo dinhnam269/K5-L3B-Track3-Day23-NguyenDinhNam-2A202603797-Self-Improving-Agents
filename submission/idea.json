@@ -1,8 +1,12 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "dedupe:edge_order",
+  "hypothesis": "Ở các tác vụ dev-dedupe-0ca8583033, dev-dedupe-8b4a15e2ea và dev-dedupe-d3da4beb4a, agent v0 bỏ sót yêu cầu giữ đúng thứ tự xuất hiện đầu tiên khi lọc trùng (kể cả với phần tử dạng list, bỏ qua sentinel và hỗ trợ đảo ngược đầu ra).",
+  "lesson": "When deduplicating items, keep the first occurrence in encounter order, support unhashable list items, drop the configured sentinel, and apply reverse only to the deduplicated result.",
+  "evidence_task_ids": [
+    "dev-dedupe-0ca8583033",
+    "dev-dedupe-8b4a15e2ea",
+    "dev-dedupe-d3da4beb4a"
+  ],
+  "predicted_delta_pp": 15.0,
+  "predicted_token_change_pct": 8.0
 }
